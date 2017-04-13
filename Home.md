@@ -4,10 +4,10 @@ The project is still at a very early stage. Some things still need to be clarifi
 
 # The software bases for the project are:
 
-https://www.netfilter.org/
-https://rlworkman.net/howtos/ulogd.html
+* https://www.netfilter.org/
+* https://rlworkman.net/howtos/ulogd.html
 
 # I was inspired by
 
-http://fwlogwatch.inside-security.de/
-http://www.gege.org/iptables/
+* http://fwlogwatch.inside-security.de/
+* http://www.gege.org/iptables/
